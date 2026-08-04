@@ -67,6 +67,4 @@ flowchart LR
 |---|---|
 | Intro to SQL | [View](./intro-to-sql/certificate.png) |
 | Advanced SQL | [View](./advanced-sql/certificate.png) |
-|---|---|
-| Intro to SQL | *(added once available)* |
-| Advanced SQL | *(added once available)* |
+
