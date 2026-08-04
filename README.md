@@ -49,9 +49,24 @@ flowchart LR
 | **Kaggle Notebooks** | Execution environment |
 | **pandas** | Post-query analysis via `.to_dataframe()` |
 
+## Key Learnings
+
+| Area | What I Can Now Do |
+|---|---|
+| **Core Querying** | Filter with `WHERE`, aggregate with `GROUP BY`/`HAVING`, rank with `ORDER BY` |
+| **Schema-First Thinking** | Never assume a column's name or type — always inspect `table.schema` before querying |
+| **CTEs** | Use `WITH` to pre-filter large tables before the real aggregation runs, cutting scanned data |
+| **JOINs** | Choose the correct JOIN type deliberately — `INNER` silently drops unmatched rows, `LEFT`/`FULL` preserve them |
+| **Window Functions** | Use `OVER()`, `PARTITION BY`, `RANK()`, and `LAG()` to compute across related rows without collapsing them |
+| **Nested/Repeated Data** | Access nested fields via dot notation, flatten repeated arrays with `UNNEST()` |
+| **Query Efficiency** | Judge which queries deserve optimization based on execution frequency and data growth, not just complexity |
+
 ## Certificates
 
 | Course | Certificate |
+|---|---|
+| Intro to SQL | [View](./intro-to-sql/certificate.png) |
+| Advanced SQL | [View](./advanced-sql/certificate.png) |
 |---|---|
 | Intro to SQL | *(added once available)* |
 | Advanced SQL | *(added once available)* |
