@@ -1,12 +1,26 @@
 # Intro to SQL — Google BigQuery
 
+![Course](https://img.shields.io/badge/Kaggle-Intro%20to%20SQL-20BEFF) ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
+
 **Course:** [Kaggle — Intro to SQL](https://www.kaggle.com/learn/intro-to-sql)
 **Tools:** Python, Google BigQuery, `google-cloud-bigquery`
-**Status:** ✅ Complete
 
 ## Overview
 
 Fundamentals of querying large-scale datasets using SQL on Google BigQuery, Google Cloud's serverless data warehouse. Each lesson works with a different real public dataset, forcing a fresh schema to be understood before writing any query.
+
+## Lesson Summary
+
+| # | Lesson | Dataset | Core Concept |
+|---|---|---|---|
+| 1 | Getting Started With SQL and BigQuery | Chicago Crime | Client, Dataset/Table refs, schema inspection |
+| 2 | Select, From & Where | OpenAQ (air quality) | Row-level filtering |
+| 3 | Group By, Having & Count | Hacker News | Aggregation + post-aggregation filtering |
+| 4 | Order By | World Bank Education | Ranking aggregated results |
+| 5 | As & With | Chicago Taxi Trips | CTEs for scoped, efficient querying |
+| 6 | Joining Data | Stack Overflow | Combining tables via shared keys |
+
+---
 
 ## Lesson 1 — Getting Started With SQL and BigQuery
 
